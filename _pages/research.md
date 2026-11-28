@@ -12,7 +12,7 @@ permalink: /research/
 <h2 class="research-title">Statistical analysis of time-use data</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
 <div class="research-chips" markdown="0">
-  <span href="{{ '/papers/arcas25_statistics_dissertation.pdf' | relative_url }}" class="chip">BSc Dissertation (Catalan)</span>
+  <a href="{{ '/papers/arcas25_statistics_dissertation.pdf' | relative_url }}" class="chip">BSc Dissertation (Catalan)</a>
 </div>
 </div>
 </div>
@@ -24,8 +24,8 @@ permalink: /research/
 <h2 class="research-title">AIVET</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
 <div class="research-chips" markdown="0">
-  <span href="{{ 'https://ddd.uab.cat/pub/tfg/2024/tfg_7594097/TFG_def.pdf' }}" class="chip">BSc Dissertation</span>
-  <span href="{{ '/posters/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster</span>
+  <a href="{{ 'https://ddd.uab.cat/pub/tfg/2024/tfg_7594097/TFG_def.pdf' }}" class="chip">BSc Dissertation</a>
+  <a href="{{ '/posters/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster</a>
 </div>
 </div>
 </div>
