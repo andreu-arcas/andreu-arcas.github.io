@@ -1,7 +1,7 @@
 ---
-title: "Team"
+title: "STOR-i"
 layout: page
-permalink: /team/
+permalink: /stor-i/
 ---
 
 # Team
