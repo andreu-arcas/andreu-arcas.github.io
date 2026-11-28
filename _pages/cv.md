@@ -7,6 +7,11 @@ permalink: /cv/
 # About
 
 <div class="section-card">
+<h3>Employment</h3>
+* (2026) SNCF Reseau
+</div>
+
+<div class="section-card">
 <div class="pi-card">
 <img src="{{ site.photo | prepend: '/images/' | relative_url }}" class="pi-photo" alt="{{ site.name }}" width="160" height="160">
 <div>
