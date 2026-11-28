@@ -53,6 +53,7 @@ nav_pages:
   # - name: software
   # - name: teaching
   - name: research
+  - name: cv
   - name: stor-i
   - name: life
   - name: blog
