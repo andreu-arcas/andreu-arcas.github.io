@@ -7,6 +7,7 @@ permalink: /
 <h1 class="home-hero">{{ site.name }}</h1>
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
+<!--
 <div class="chip-container" markdown="0">
 <a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
 <a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
@@ -15,6 +16,7 @@ permalink: /
 <a href="{{ '/research' | relative_url }}" class="chip">Quantum Computing</a>
 <a href="{{ '/research' | relative_url }}" class="chip">Nanotechnology</a>
 </div>
+-->
 
 Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
 It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
