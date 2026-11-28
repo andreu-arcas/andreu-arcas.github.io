@@ -27,11 +27,12 @@ permalink: /research/
 <div class="research-chips" markdown="0">
   <a href="{{ '/research' | relative_url }}" class="chip">
   <span href="{{ 'https://ddd.uab.cat/pub/tfg/2024/tfg_7594097/TFG_def.pdf' }}" class="chip">BSc Dissertation</span>
-  <span href="{{ '/slides/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster (Catalan)</span>
+  <span href="{{ '/posters/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster</span>
 </div>
 </div>
 </div>
 
+<!--
 <div class="research-grid">
 
 <div class="research-card">
@@ -83,3 +84,4 @@ permalink: /research/
 </div>
 
 </div>
+-->
