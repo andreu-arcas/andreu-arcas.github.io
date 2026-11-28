@@ -15,8 +15,7 @@ permalink: /about/
 </div>
 
 <div class="section-card">
-# Employment
-<h3>Employment</h3>
+<h2>Employment</h2>
 * (2026) SNCF Réseau & Institut de Sciences de la Terre (UGA): MSc Internship
 * (2024-2025) Department of Sociology (UAB): BSc Internship
 </div>
