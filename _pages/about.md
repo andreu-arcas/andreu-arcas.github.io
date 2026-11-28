@@ -1,7 +1,7 @@
 ---
-title: "CV"
+title: "About"
 layout: page
-permalink: /cv/
+permalink: /about/
 ---
 
 # About
@@ -15,6 +15,7 @@ permalink: /cv/
 </div>
 
 <div class="section-card">
+# Employment
 <h3>Employment</h3>
 * (2026) SNCF Réseau & Institut de Sciences de la Terre (UGA): MSc Internship
 * (2024-2025) Department of Sociology (UAB): BSc Internship
