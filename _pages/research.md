@@ -12,7 +12,7 @@ permalink: /research/
 <h2 class="research-title">Statistical analysis of time-use data</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
 <div class="research-chips" markdown="0">
-  <a href="{{ '/papers/arcas25_statistics_dissertation.pdf' | relative_url }}" class="chip">BSc Dissertation (Catalan)</a>
+  <a target="_blank" rel="noopener" href="{{ '/papers/arcas25_statistics_dissertation.pdf' | relative_url }}" class="chip">BSc Dissertation (Catalan)</a>
 </div>
 </div>
 </div>
