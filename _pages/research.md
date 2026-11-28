@@ -19,6 +19,19 @@ permalink: /research/
 </div>
 
 
+<div class="research-card">
+<img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
+<div class="research-body">
+<h2 class="research-title">AIVET</h2>
+<p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
+<div class="research-chips" markdown="0">
+  <a href="{{ '/research' | relative_url }}" class="chip">
+  <span href="{{ 'https://ddd.uab.cat/pub/tfg/2024/tfg_7594097/TFG_def.pdf' }}" class="chip">BSc Dissertation</span>
+  <span href="{{ '/slides/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster (Catalan)</span>
+</div>
+</div>
+</div>
+
 <div class="research-grid">
 
 <div class="research-card">
