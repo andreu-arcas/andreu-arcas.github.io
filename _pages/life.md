@@ -5,3 +5,5 @@ permalink: /life/
 ---
 
 # Life
+
+Life
