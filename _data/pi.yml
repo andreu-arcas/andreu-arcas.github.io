@@ -4,8 +4,10 @@
 
 # EXAMPLE -- replace or delete
 - education:
-    - "(1942) Ph.D. Physics, Princeton University"
-    - "(1939) B.S. Physics, Massachusetts Institute of Technology"
-  educationshort:
-    - "(1942) Ph.D. Physics, Princeton"
-    - "(1939) B.S. Physics, MIT"
+    - "(2027) MRes Statistics and Operational Research, Lancaster University"
+    - "(2026) MSc Applied Mathematics, Université Grenoble Alpes (Ensimag)"
+    - "(2025) BSc Statistics,Universitat Autònoma de Barcelona"
+    - "(2025) BSc Sociology, Universitat Autonoma de Barcelona"
+  # educationshort: -- for homepage
+    # - "(1942) Ph.D. Physics, Princeton"
+    # - "(1939) B.S. Physics, MIT"
