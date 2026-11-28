@@ -7,8 +7,17 @@ permalink: /cv/
 # About
 
 <div class="section-card">
+<h3>Education</h3>
+* MRes Statistics and Operational Research, Lancaster University, 2027 (expected)
+* MSc Applied Mathematics, Université Grenoble Alpes (Ensimag), 2026
+* BSc Statistics, Universitat Autònoma de Barcelona, 2025
+* BSc Sociology, Universitat Autonoma de Barcelona, 2025
+</div>
+
+<div class="section-card">
 <h3>Employment</h3>
-* (2026) SNCF Reseau
+* (2026) SNCF Réseau & Institut de Sciences de la Terre (UGA): MSc Internship
+* (2024-2025) Department of Sociology (UAB): BSc Internship
 </div>
 
 <div class="section-card">
