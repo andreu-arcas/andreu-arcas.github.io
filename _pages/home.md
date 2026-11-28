@@ -22,6 +22,11 @@ Theoretical physics is a branch of physics that focuses on the development of ma
 It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
 Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
 
+# Research interests
+<div class="chip-container" markdown="0">
+<a href="{{ '/research' | relative_url }}" class="chip">Statistics</a>
+</div>
+
 <!--
 <div class="callout callout-success" markdown="0">
 <div class="callout-title">{% include icon.html name="award" class="callout-icon" %} Nobel Prize in Physics, 1965</div>
