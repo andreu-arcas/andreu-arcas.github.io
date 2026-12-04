@@ -6,6 +6,8 @@ permalink: /research/
 
 # Research
 
+<div class="research-grid">
+  
 <div class="research-card">
 <img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
 <div class="research-body">
@@ -28,6 +30,8 @@ permalink: /research/
   <a href="{{ '/posters/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster</a>
 </div>
 </div>
+</div>
+
 </div>
 
 <!--
