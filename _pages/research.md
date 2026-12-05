@@ -34,8 +34,8 @@ permalink: /research/
 <div class="research-card">
 <img src="{{ '/images/research/aivet_logo.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="AIVET project logo">
 <div class="research-body">
-<h2 class="research-title">AIVET</h2>
-<p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
+<h2 class="research-title">Transitions from education from employment</h2>
+<p class="research-desc">During my BSc internship, I worked in the AIVET project within the Department of Sociology (UAB). I performed a statistical analysis of previously unexplored Catalan educational data and developed multilevel models to find inequalities in the transition from Vocational Education and Training (VET) to employment. The results pointed to gender, age and socioeconomic status being highly related to labour market outcomes.</p>
 <div class="research-chips" markdown="0">
   <a href="{{ 'https://ddd.uab.cat/pub/tfg/2024/tfg_7594097/TFG_def.pdf' }}" class="chip">BSc Dissertation</a>
   <a href="{{ '/posters/arcas25_sociology_poster.pdf' | relative_url }}" class="chip">Poster</a>
