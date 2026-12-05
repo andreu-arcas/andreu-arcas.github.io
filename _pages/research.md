@@ -22,8 +22,8 @@ permalink: /research/
 <div class="research-card">
 <img src="{{ '/images/research/calendar.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Weekly schedule">
 <div class="research-body">
-<h2 class="research-title">Statistical analysis of time-use data</h2>
-<p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
+<h2 class="research-title">Time use</h2>
+<p class="research-desc">I have worked on the statistical analysis of sequential data, applied to time-use surveys in the USA (BSc dissertation) and Catalonia (article). I have explored various clustering approaches and found the association of clusters with socioeconomic factors via multinomial regression models.</p>
 <div class="research-chips" markdown="0">
   <a target="_blank" rel="noopener" href="{{ '/papers/arcas25_statistics_dissertation.pdf' | relative_url }}" class="chip">BSc Dissertation (Catalan)</a>
 </div>
