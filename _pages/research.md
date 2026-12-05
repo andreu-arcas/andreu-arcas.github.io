@@ -32,7 +32,7 @@ permalink: /research/
 
 
 <div class="research-card">
-<img src="{{ '/images/research/aivet.png' | relative_url }}" class="research-thumb" width="400" height="100" alt="AIVET project logo">
+<img src="{{ '/images/research/aivet_logo.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="AIVET project logo">
 <div class="research-body">
 <h2 class="research-title">AIVET</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
