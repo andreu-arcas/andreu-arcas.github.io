@@ -20,7 +20,7 @@ permalink: /research/
 </div>
   
 <div class="research-card">
-<img src="{{ '/images/research/sequence_plot.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Sequence plot">
+<img src="{{ '/images/research/calendar.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Weekly schedule">
 <div class="research-body">
 <h2 class="research-title">Statistical analysis of time-use data</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
@@ -32,7 +32,7 @@ permalink: /research/
 
 
 <div class="research-card">
-<img src="{{ '/images/research/aivet.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="AIVET project logo">
+<img src="{{ '/images/research/aivet.png' | relative_url }}" class="research-thumb" width="500" height="200" alt="AIVET project logo">
 <div class="research-body">
 <h2 class="research-title">AIVET</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
