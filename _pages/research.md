@@ -9,7 +9,7 @@ permalink: /research/
 <div class="research-grid">
 
 <div class="research-card">
-<img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
+<img src="{{ '/images/research/2026-11-14_railway.jpeg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Railway">
 <div class="research-body">
 <h2 class="research-title">Landslide susceptibility mapping</h2>
 <p class="research-desc">During my MSc internship, I worked with SNCF Réseau (the French railway infrastructure manager) and ISTerre (a research lab at Université Grenoble Alpes) to map landslide risk along railways. Using topographic, geologic, hydrologic, environmental and radar interferometry (InSAR) data, I developed a Machine Learning framework to generate a landslide susceptibility mapping of railways in the French Alps.</p>
@@ -20,7 +20,7 @@ permalink: /research/
 </div>
   
 <div class="research-card">
-<img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
+<img src="{{ '/images/research/sequence_plot.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="Sequence plot">
 <div class="research-body">
 <h2 class="research-title">Statistical analysis of time-use data</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
@@ -32,7 +32,7 @@ permalink: /research/
 
 
 <div class="research-card">
-<img src="{{ '/images/research/qed.svg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Feynman diagram">
+<img src="{{ '/images/research/aivet.png' | relative_url }}" class="research-thumb" width="400" height="200" alt="AIVET project logo">
 <div class="research-body">
 <h2 class="research-title">AIVET</h2>
 <p class="research-desc">Development of the path integral formulation of quantum mechanics and its application to quantum electrodynamics (QED). This work introduced Feynman diagrams as a powerful tool for calculating particle interactions, providing an intuitive visual representation of complex quantum processes.</p>
