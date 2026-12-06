@@ -12,5 +12,5 @@ I joined STOR-i in October 2026. STOR-i is a world-class Centre for Doctoral Tra
 <a href="{{ 'https://www.lancaster.ac.uk/stor-i/' }}" class="chip">STOR-i website</a>
 </div>
 
-<iframe style="width: 50%; aspect-ratio: 16/9; border: 0;"
+<iframe style="width: 70%; aspect-ratio: 16/9; border: 0;"
         src="https://www.youtube.com/embed/7ZL7N8WrN-0" allowfullscreen></iframe>
