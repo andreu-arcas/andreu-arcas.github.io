@@ -4,10 +4,10 @@ layout: homelay
 permalink: /
 ---
 
+<!--
 <h1 class="home-hero">{{ site.name }}</h1>
 <p class="home-hero-sub">{{ site.title }}, {{ site.institution }}</p>
 
-<!--
 <div class="chip-container" markdown="0">
 <a href="{{ '/research' | relative_url }}" class="chip">Quantum Electrodynamics</a>
 <a href="{{ '/research' | relative_url }}" class="chip">Path Integrals</a>
@@ -18,14 +18,26 @@ permalink: /
 </div>
 -->
 
-Theoretical physics is a branch of physics that focuses on the development of mathematical models and theories to understand and explain natural phenomena.
-It plays a crucial role in our understanding of the fundamental laws of the universe and the fundamental particles that make up all matter.
-Research in theoretical physics helps us to make predictions about how the universe works and to test these predictions through experiments.
+# Hello!
+
+I joined the [STOR-i CDT](/stor-i/) in October 2026 and am currently an MRes student in Statistics and Operational Research at Lancaster University. I was previously an intern at SNCF Réseau, where I worked in assessing landslide susceptibility along railways in the French Alps.
+
+You can reach me at [a.arcas@lancaster.ac.uk](mailto:a.arcas@lancaster.ac.uk).
+
+My resume is available here (Updated 6 December 2026):
+<div class="chip-container" markdown="0">
+<a href="{{ '/papers/resume_andreu_arcas.pdf' | relative_url }}" class="chip">Resume</a>
+</div>
+
 
 # Research interests
 <div class="chip-container" markdown="0">
 <a href="{{ '/research' | relative_url }}" class="chip">Statistics</a>
 </div>
+
+<!--
+Here I could add something like a "current research summary"
+-->
 
 <!--
 <div class="callout callout-success" markdown="0">
@@ -48,8 +60,3 @@ Research in theoretical physics helps us to make predictions about how the unive
 </div>
 {% endif %}
 -->
-
-## About me
-
-I am a physicist working in the field of quantum mechanics and quantum electrodynamics.
-I received my undergraduate degree in physics from the Massachusetts Institute of Technology (MIT) in 1939 and went on to earn my PhD from Princeton University in 1942.
