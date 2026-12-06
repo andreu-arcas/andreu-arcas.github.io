@@ -24,7 +24,7 @@ I joined the [STOR-i CDT](/stor-i/) in October 2026 and am currently an MRes stu
 
 You can reach me at [a.arcas@lancaster.ac.uk](mailto:a.arcas@lancaster.ac.uk).
 
-My resume is available here (Updated 6 December 2026):
+My resume is available here (updated 6 December 2026):
 <div class="chip-container" markdown="0">
 <a href="{{ '/papers/resume_andreu_arcas.pdf' | relative_url }}" class="chip">Resume</a>
 </div>
