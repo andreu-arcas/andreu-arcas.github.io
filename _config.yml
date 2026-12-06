@@ -52,8 +52,8 @@ nav_pages:
   # - name: talks
   # - name: software
   # - name: teaching
+  # - name: about
   - name: research
-  - name: about
   - name: stor-i
   - name: life
   - name: blog
