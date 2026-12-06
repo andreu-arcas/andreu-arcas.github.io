@@ -5,5 +5,5 @@
 # EXAMPLE -- replace or delete
 - image: lu_logo.png
   url: https://www.lancaster.ac.uk/
-- image: epsrc_logo.png
+- image: epsrc.jpg
   url: https://www.ukri.org/councils/epsrc/
