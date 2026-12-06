@@ -32,7 +32,7 @@ permalink: /research/
 
 
 <div class="research-card">
-<img src="{{ '/images/research/aivet_logo.png' | relative_url }}" class="research-thumb" width="400" height="168" alt="AIVET project logo">
+<img src="{{ '/images/research/classroom.jpg' | relative_url }}" class="research-thumb" width="400" height="200" alt="Classroom">
 <div class="research-body">
 <h2 class="research-title">Transitions from education to employment</h2>
 <p class="research-desc">During my BSc internship, I worked in the AIVET project within the Department of Sociology (UAB). I performed a statistical analysis of previously unexplored Catalan educational data and developed multilevel models to find inequalities in the transition from Vocational Education and Training (VET) to employment. The results pointed to gender, age and socioeconomic status being highly related to labour market outcomes.</p>
