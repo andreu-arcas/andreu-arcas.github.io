@@ -14,14 +14,3 @@ I joined STOR-i in October 2026. STOR-i is a world-class Centre for Doctoral Tra
 
 <iframe style="width: 50%; aspect-ratio: 16/9; border: 0;"
         src="https://www.youtube.com/embed/7ZL7N8WrN-0" allowfullscreen></iframe>
-
-{% if site.data.funders %}
-<div class="section-card">
-<!-- <h4>Sponsors</h4> -->
-<div class="sponsor-logos" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-6);">
-{% for funder in site.data.funders %}
-<a href="{{ funder.url }}" target="_blank"><img src="{{ funder.image | prepend: '/images/' | relative_url }}" alt="Funder logo" style="max-height: 80px; max-width: 200px; border-radius: 0;" loading="lazy"></a>
-{% endfor %}
-</div>
-</div>
-{% endif %}
