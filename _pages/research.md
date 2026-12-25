@@ -14,7 +14,7 @@ permalink: /research/
 <h2 class="research-title">Landslide susceptibility mapping</h2>
 <p class="research-desc">During my MSc internship, I worked with SNCF Réseau (the French railway infrastructure manager) and ISTerre (a research lab at Université Grenoble Alpes) to map landslide risk along railways. Using topographic, geologic, hydrologic, environmental and radar interferometry (InSAR) data, I developed a Machine Learning framework to generate a landslide susceptibility mapping of railways in the French Alps.</p>
 <div class="research-chips" markdown="0">
-  <a target="_blank" rel="noopener" href="{{ 'https://dumas.ccsd.cnrs.fr/view/index/docid/5750030' }}" class="chip">MSc Dissertation</a>
+  <a target="_blank" rel="noopener" href="{{ 'https://dumas.ccsd.cnrs.fr/dumas-05920346' }}" class="chip">MSc Dissertation</a>
 </div>
 </div>
 </div>
